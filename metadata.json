@@ -1,0 +1,8 @@
+{
+  "name": "Meridian 2027 — FOAHK Case Competition Harness",
+  "description": "Multi-model AI harness and quantitative wealth architecture workbench engineered for the FOAHK 2027 Case Competition: Alternative Investments, Intergenerational Succession, and Legacy Governance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
